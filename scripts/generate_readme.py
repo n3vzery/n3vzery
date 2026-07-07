@@ -81,8 +81,16 @@ def fetch_user(username: str) -> dict | None:
         return None
 
 
-def shields_url(service: str, *, style: str = "for-the-badge") -> str:
-    return f"https://img.shields.io/{service}?style={style}&labelColor=1a1a2e&color=3b8ed0&logo=github"
+def shields_url(
+    service: str,
+    *,
+    style: str = "for-the-badge",
+    label: str | None = None,
+) -> str:
+    url = f"https://img.shields.io/{service}?style={style}&labelColor=1a1a2e&color=3b8ed0&logo=github"
+    if label:
+        url += f"&label={label.replace(' ', '%20')}"
+    return url
 
 
 def static_badge(label: str, message: str, *, style: str = "for-the-badge") -> str:
@@ -94,8 +102,8 @@ def static_badge(label: str, message: str, *, style: str = "for-the-badge") -> s
     )
 
 
-def shields_img(service: str, alt: str) -> str:
-    src = shields_url(service).replace("&", "&amp;")
+def shields_img(service: str, alt: str, *, label: str | None = None) -> str:
+    src = shields_url(service, label=label).replace("&", "&amp;")
     return f'<img src="{src}" alt="{alt}" />'
 
 
@@ -127,18 +135,18 @@ def build_stats_badges(username: str, stats_repos: list[str]) -> str:
     )
 
     stars = "\n".join(
-        f"  {shields_img(f'github/stars/{username}/{repo}', f'{repo} stars')}"
+        f"  {shields_img(f'github/stars/{username}/{repo}', f'{repo} stars', label=repo)}"
         for repo in stats_repos
     )
 
     activity = "\n".join(
-        f"  {shields_img(f'github/last-commit/{username}/{repo}', f'{repo} last commit')}"
-        for repo in stats_repos[:2]
+        f"  {shields_img(f'github/last-commit/{username}/{repo}', f'{repo} last commit', label=f'{repo} commit')}"
+        for repo in stats_repos
     )
 
     downloads = "\n".join(
-        f"  {shields_img(f'github/downloads/{username}/{repo}/total', f'{repo} downloads')}"
-        for repo in stats_repos[:2]
+        f"  {shields_img(f'github/downloads/{username}/{repo}/total', f'{repo} downloads', label=f'{repo} dl')}"
+        for repo in stats_repos
     )
 
     return f"""<p>
