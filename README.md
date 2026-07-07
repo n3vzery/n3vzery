@@ -55,10 +55,21 @@ Forking, improving, and shipping things that actually work.
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=n3vzery&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=3b8ed0&icon_color=3b8ed0&text_color=c9d1d9&count_private=false" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=n3vzery&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=3b8ed0&text_color=c9d1d9&langs_count=8" alt="Top languages" />
+<p>
+  <img src="https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/n3vzery&query=$.followers&label=Followers&style=for-the-badge&color=3b8ed0&labelColor=1a1a2e&logo=github" alt="Followers" />
+  <img src="https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/n3vzery&query=$.public_repos&label=Public%20Repos&style=for-the-badge&color=3b8ed0&labelColor=1a1a2e&logo=github" alt="Public repos" />
+</p>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=n3vzery&theme=tokyonight&hide_border=true&background=0D1117&ring=3b8ed0&fire=3b8ed0&currStreakLabel=3b8ed0" alt="GitHub streak" />
+<p>
+  <img src="https://img.shields.io/github/stars/n3vzery/OAR-Tool-Redux?style=for-the-badge&label=OAR-Tool-Redux&labelColor=1a1a2e&color=3b8ed0&logo=github" alt="OAR-Tool-Redux stars" />
+  <img src="https://img.shields.io/github/stars/n3vzery/nztool_oar?style=for-the-badge&label=nztool_oar&labelColor=1a1a2e&color=3b8ed0&logo=github" alt="nztool_oar stars" />
+  <img src="https://img.shields.io/github/stars/n3vzery/google-clean-search?style=for-the-badge&label=google-clean-search&labelColor=1a1a2e&color=3b8ed0&logo=github" alt="google-clean-search stars" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/github/last-commit/n3vzery/OAR-Tool-Redux?style=for-the-badge&label=Last%20commit&labelColor=1a1a2e&color=3b8ed0&logo=github" alt="Last commit" />
+  <img src="https://img.shields.io/github/downloads/n3vzery/OAR-Tool-Redux/total?style=for-the-badge&label=OAR%20downloads&labelColor=1a1a2e&color=3b8ed0&logo=github" alt="OAR downloads" />
+</p>
 
 </div>
 
@@ -68,7 +79,10 @@ Forking, improving, and shipping things that actually work.
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=n3vzery&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=3b8ed0&line=3b8ed0&point=ffffff&area=true" alt="Contribution graph" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/n3vzery/n3vzery/output/github-contribution-grid-snake-dark.svg" />
+  <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/n3vzery/n3vzery/output/github-contribution-grid-snake.svg" />
+</picture>
 
 </div>
 
