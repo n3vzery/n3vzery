@@ -29,7 +29,7 @@ Forking, improving, and shipping things that actually work.
 
 | Project | Description | Stack |
 | :--- | :--- | :---: |
-| [**OAR-Tool-Redux**](https://github.com/n3vzery/OAR-Tool-Redux) | Save editor for One Armed Robber with Max All preset, map unlocks, cosmetics, cash, and level editing | `Python` |
+| [**OAR-Tool-Redux**](https://github.com/n3vzery/OAR-Tool-Redux) | Save editor for One Armed Robber with Max All, quick presets, restore backup, and save value preview | `Python` |
 | [**nztool_oar**](https://github.com/n3vzery/nztool_oar) | Multi helper tool for One Armed Robber | `Rust` |
 | [**google-clean-search**](https://github.com/n3vzery/google-clean-search) | Private Google Search while staying logged into Google services | `JavaScript` |
 | [**tg-ws-proxy-linux-wayland**](https://github.com/n3vzery/tg-ws-proxy-linux-wayland) | Local MTProto proxy for Telegram loading issues | `Python` |
