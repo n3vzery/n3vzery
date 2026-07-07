@@ -18,14 +18,8 @@ jobs:
         with:
           github_user_name: n3vzery
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
-
-      - name: Move snake files
-        run: |
-          mkdir -p output
-          mv dist/github-contribution-grid-snake.svg output/
-          mv dist/github-contribution-grid-snake-dark.svg output/
+            output/github-contribution-grid-snake.svg
+            output/github-contribution-grid-snake-dark.svg?palette=github-dark
 
       - name: Commit snake
         run: |
