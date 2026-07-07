@@ -64,67 +64,74 @@ def build_featured_table(username: str, projects: list[dict]) -> str:
     return "\n".join(lines)
 
 
+def fetch_user(username: str) -> dict | None:
+    url = f"{API}/users/{username}"
+    req = urllib.request.Request(
+        url,
+        headers={
+            "Accept": "application/vnd.github+json",
+            "User-Agent": "n3vzery-profile-readme-generator",
+        },
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=30) as resp:
+            return json.loads(resp.read().decode("utf-8"))
+    except urllib.error.HTTPError as exc:
+        print(f"warning: failed to fetch {url}: {exc}", file=sys.stderr)
+        return None
+
+
+def shields_url(service: str, *, style: str = "for-the-badge") -> str:
+    return f"https://img.shields.io/{service}?style={style}&labelColor=1a1a2e&color=3b8ed0&logo=github"
+
+
+def static_badge(label: str, message: str, *, style: str = "for-the-badge") -> str:
+    safe_label = label.replace(" ", "%20")
+    safe_message = str(message).replace(" ", "%20")
+    return (
+        "https://img.shields.io/badge/"
+        f"{safe_label}-{safe_message}-3b8ed0?style={style}&labelColor=1a1a2e&logo=github"
+    )
+
+
 def build_release_badges(username: str, badges: list[dict]) -> str:
     parts = []
     for badge in badges:
         repo = badge["repo"]
         label = badge.get("label", repo)
-        img = (
-            f"https://img.shields.io/github/v/release/{username}/{repo}"
-            f"?style=for-the-badge&label={label}&labelColor=1a1a2e&color=3b8ed0&logo=github"
-        )
+        img = shields_url(f"github/v/release/{username}/{repo}")
         url = f"https://github.com/{username}/{repo}/releases/latest"
         parts.append(f"[![{label}]({img})]({url})")
     return "\n".join(parts)
 
 
 def build_stats_badges(username: str, stats_repos: list[str]) -> str:
-    stars = "\n".join(
-        (
-            "  <img "
-            f'src="https://img.shields.io/github/stars/{username}/{repo}?style=for-the-badge'
-            f'&label={repo}&labelColor=1a1a2e&color=3b8ed0&logo=github" '
-            f'alt="{repo} stars" />'
-        )
+    user = fetch_user(username) or {}
+    public_repos = user.get("public_repos", 0)
+
+    account = "  ".join(
+        [
+            f"[![Followers]({shields_url(f'github/followers/{username}')})](https://github.com/{username}?tab=followers)",
+            f"[![Public Repos]({static_badge('Public Repos', public_repos)})](https://github.com/{username}?tab=repositories)",
+        ]
+    )
+
+    stars = "  ".join(
+        f"[![{repo} stars]({shields_url(f'github/stars/{username}/{repo}')})](https://github.com/{username}/{repo}/stargazers)"
         for repo in stats_repos
     )
 
-    activity = "\n".join(
-        (
-            "  <img "
-            f'src="https://img.shields.io/github/last-commit/{username}/{repo}?style=for-the-badge'
-            f'&label={repo}%20last%20commit&labelColor=1a1a2e&color=3b8ed0&logo=github" '
-            f'alt="{repo} last commit" />'
-        )
+    activity = "  ".join(
+        f"[![{repo} last commit]({shields_url(f'github/last-commit/{username}/{repo}')})](https://github.com/{username}/{repo}/commits/main)"
         for repo in stats_repos[:2]
     )
 
-    downloads = "\n".join(
-        (
-            "  <img "
-            f'src="https://img.shields.io/github/downloads/{username}/{repo}/total?style=for-the-badge'
-            f'&label={repo}%20downloads&labelColor=1a1a2e&color=3b8ed0&logo=github" '
-            f'alt="{repo} downloads" />'
-        )
+    downloads = "  ".join(
+        f"[![{repo} downloads]({shields_url(f'github/downloads/{username}/{repo}/total')})](https://github.com/{username}/{repo}/releases)"
         for repo in stats_repos[:2]
     )
 
-    return f"""<p>
-  <img src="https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/{username}&query=$.followers&label=Followers&style=for-the-badge&color=3b8ed0&labelColor=1a1a2e&logo=github" alt="Followers" />
-  <img src="https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/{username}&query=$.public_repos&label=Public%20Repos&style=for-the-badge&color=3b8ed0&labelColor=1a1a2e&logo=github" alt="Public repos" />
-</p>
-
-<p>
-{stars}
-</p>
-
-<p>
-{activity}
-</p>
-
-<p>
-{downloads}
-</p>"""
+    return f"{account}<br/><br/>{stars}<br/><br/>{activity}<br/><br/>{downloads}"
 
 
 def render(template: str, mapping: dict[str, str]) -> str:

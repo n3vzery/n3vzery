@@ -49,7 +49,9 @@ Forking, improving, and shipping things that actually work.
 
 <div align="center">
 
+<p>
 {{STATS_BADGES}}
+</p>
 
 </div>
 
