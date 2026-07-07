@@ -1,0 +1,42 @@
+{
+  "username": "n3vzery",
+  "featured_projects": [
+    {
+      "repo": "OAR-Tool-Redux",
+      "stack": "Python",
+      "description": "Save editor for One Armed Robber with Max All, quick presets, restore backup, and save value preview"
+    },
+    {
+      "repo": "nztool_oar",
+      "stack": "Rust",
+      "description": "Macro utility for One Armed Robber with hotkeys, themes, presets, and auto-update"
+    },
+    {
+      "repo": "google-clean-search",
+      "stack": "JavaScript"
+    },
+    {
+      "repo": "tg-ws-proxy-linux-wayland",
+      "stack": "Python"
+    },
+    {
+      "repo": "PIN-Generator",
+      "stack": "Python"
+    }
+  ],
+  "release_badges": [
+    {
+      "repo": "OAR-Tool-Redux",
+      "label": "OAR-Tool-Redux"
+    },
+    {
+      "repo": "nztool_oar",
+      "label": "nztool_oar"
+    }
+  ],
+  "stats_repos": [
+    "OAR-Tool-Redux",
+    "nztool_oar",
+    "google-clean-search"
+  ]
+}

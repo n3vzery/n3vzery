@@ -30,10 +30,10 @@ Forking, improving, and shipping things that actually work.
 | Project | Description | Stack |
 | :--- | :--- | :---: |
 | [**OAR-Tool-Redux**](https://github.com/n3vzery/OAR-Tool-Redux) | Save editor for One Armed Robber with Max All, quick presets, restore backup, and save value preview | `Python` |
-| [**nztool_oar**](https://github.com/n3vzery/nztool_oar) | Multi helper tool for One Armed Robber | `Rust` |
-| [**google-clean-search**](https://github.com/n3vzery/google-clean-search) | Private Google Search while staying logged into Google services | `JavaScript` |
-| [**tg-ws-proxy-linux-wayland**](https://github.com/n3vzery/tg-ws-proxy-linux-wayland) | Local MTProto proxy for Telegram loading issues | `Python` |
-| [**PIN-Generator**](https://github.com/n3vzery/PIN-Generator) | Secure PIN generator with pattern filtering and strength scoring | `Python` |
+| [**nztool_oar**](https://github.com/n3vzery/nztool_oar) | Macro utility for One Armed Robber with hotkeys, themes, presets, and auto-update | `Rust` |
+| [**google-clean-search**](https://github.com/n3vzery/google-clean-search) | Private Google Search while staying logged into Gmail and other Google services. Strips tracking cookies and headers at network level. | `JavaScript` |
+| [**tg-ws-proxy-linux-wayland**](https://github.com/n3vzery/tg-ws-proxy-linux-wayland) | Local MTProto proxy server for partial bypassing of Telegram loading | `Python` |
+| [**PIN-Generator**](https://github.com/n3vzery/PIN-Generator) | A secure PIN generator written in Python. Filters out common patterns, repeated digits, and predictable combinations. Can also score the strength of an existing PIN. | `Python` |
 
 ---
 
@@ -67,8 +67,13 @@ Forking, improving, and shipping things that actually work.
 </p>
 
 <p>
-  <img src="https://img.shields.io/github/last-commit/n3vzery/OAR-Tool-Redux?style=for-the-badge&label=Last%20commit&labelColor=1a1a2e&color=3b8ed0&logo=github" alt="Last commit" />
-  <img src="https://img.shields.io/github/downloads/n3vzery/OAR-Tool-Redux/total?style=for-the-badge&label=OAR%20downloads&labelColor=1a1a2e&color=3b8ed0&logo=github" alt="OAR downloads" />
+  <img src="https://img.shields.io/github/last-commit/n3vzery/OAR-Tool-Redux?style=for-the-badge&label=OAR-Tool-Redux%20last%20commit&labelColor=1a1a2e&color=3b8ed0&logo=github" alt="OAR-Tool-Redux last commit" />
+  <img src="https://img.shields.io/github/last-commit/n3vzery/nztool_oar?style=for-the-badge&label=nztool_oar%20last%20commit&labelColor=1a1a2e&color=3b8ed0&logo=github" alt="nztool_oar last commit" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/github/downloads/n3vzery/OAR-Tool-Redux/total?style=for-the-badge&label=OAR-Tool-Redux%20downloads&labelColor=1a1a2e&color=3b8ed0&logo=github" alt="OAR-Tool-Redux downloads" />
+  <img src="https://img.shields.io/github/downloads/n3vzery/nztool_oar/total?style=for-the-badge&label=nztool_oar%20downloads&labelColor=1a1a2e&color=3b8ed0&logo=github" alt="nztool_oar downloads" />
 </p>
 
 </div>
@@ -89,6 +94,7 @@ Forking, improving, and shipping things that actually work.
 
 If you like my work, a star on any repo is always appreciated.
 
-[![OAR-Tool-Redux](https://img.shields.io/github/v/release/n3vzery/OAR-Tool-Redux?style=for-the-badge&label=Latest%20release&labelColor=1a1a2e&color=3b8ed0)](https://github.com/n3vzery/OAR-Tool-Redux/releases/latest)
+[![OAR-Tool-Redux](https://img.shields.io/github/v/release/n3vzery/OAR-Tool-Redux?style=for-the-badge&label=OAR-Tool-Redux&labelColor=1a1a2e&color=3b8ed0&logo=github)](https://github.com/n3vzery/OAR-Tool-Redux/releases/latest)
+[![nztool_oar](https://img.shields.io/github/v/release/n3vzery/nztool_oar?style=for-the-badge&label=nztool_oar&labelColor=1a1a2e&color=3b8ed0&logo=github)](https://github.com/n3vzery/nztool_oar/releases/latest)
 
 </div>
