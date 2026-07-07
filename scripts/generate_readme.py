@@ -94,6 +94,16 @@ def static_badge(label: str, message: str, *, style: str = "for-the-badge") -> s
     )
 
 
+def shields_img(service: str, alt: str) -> str:
+    src = shields_url(service).replace("&", "&amp;")
+    return f'<img src="{src}" alt="{alt}" />'
+
+
+def static_img(label: str, message: str, alt: str) -> str:
+    src = static_badge(label, message).replace("&", "&amp;")
+    return f'<img src="{src}" alt="{alt}" />'
+
+
 def build_release_badges(username: str, badges: list[dict]) -> str:
     parts = []
     for badge in badges:
@@ -109,29 +119,43 @@ def build_stats_badges(username: str, stats_repos: list[str]) -> str:
     user = fetch_user(username) or {}
     public_repos = user.get("public_repos", 0)
 
-    account = "  ".join(
+    account = "\n".join(
         [
-            f"[![Followers]({shields_url(f'github/followers/{username}')})](https://github.com/{username}?tab=followers)",
-            f"[![Public Repos]({static_badge('Public Repos', public_repos)})](https://github.com/{username}?tab=repositories)",
+            f"  {shields_img(f'github/followers/{username}', 'Followers')}",
+            f"  {static_img('Public Repos', public_repos, 'Public repos')}",
         ]
     )
 
-    stars = "  ".join(
-        f"[![{repo} stars]({shields_url(f'github/stars/{username}/{repo}')})](https://github.com/{username}/{repo}/stargazers)"
+    stars = "\n".join(
+        f"  {shields_img(f'github/stars/{username}/{repo}', f'{repo} stars')}"
         for repo in stats_repos
     )
 
-    activity = "  ".join(
-        f"[![{repo} last commit]({shields_url(f'github/last-commit/{username}/{repo}')})](https://github.com/{username}/{repo}/commits/main)"
+    activity = "\n".join(
+        f"  {shields_img(f'github/last-commit/{username}/{repo}', f'{repo} last commit')}"
         for repo in stats_repos[:2]
     )
 
-    downloads = "  ".join(
-        f"[![{repo} downloads]({shields_url(f'github/downloads/{username}/{repo}/total')})](https://github.com/{username}/{repo}/releases)"
+    downloads = "\n".join(
+        f"  {shields_img(f'github/downloads/{username}/{repo}/total', f'{repo} downloads')}"
         for repo in stats_repos[:2]
     )
 
-    return f"{account}<br/><br/>{stars}<br/><br/>{activity}<br/><br/>{downloads}"
+    return f"""<p>
+{account}
+</p>
+
+<p>
+{stars}
+</p>
+
+<p>
+{activity}
+</p>
+
+<p>
+{downloads}
+</p>"""
 
 
 def render(template: str, mapping: dict[str, str]) -> str:
