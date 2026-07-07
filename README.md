@@ -29,7 +29,7 @@ Forking, improving, and shipping things that actually work.
 
 | Project | Description | Stack |
 | :--- | :--- | :---: |
-| [**OAR-Tool-Redux**](https://github.com/n3vzery/OAR-Tool-Redux) | Save editor for One Armed Robber with map unlocks, cosmetics, cash, and level editing | `Python` |
+| [**OAR-Tool-Redux**](https://github.com/n3vzery/OAR-Tool-Redux) | Save editor for One Armed Robber with Max All preset, map unlocks, cosmetics, cash, and level editing | `Python` |
 | [**nztool_oar**](https://github.com/n3vzery/nztool_oar) | Multi helper tool for One Armed Robber | `Rust` |
 | [**google-clean-search**](https://github.com/n3vzery/google-clean-search) | Private Google Search while staying logged into Google services | `JavaScript` |
 | [**tg-ws-proxy-linux-wayland**](https://github.com/n3vzery/tg-ws-proxy-linux-wayland) | Local MTProto proxy for Telegram loading issues | `Python` |
@@ -89,6 +89,6 @@ Forking, improving, and shipping things that actually work.
 
 If you like my work, a star on any repo is always appreciated.
 
-[![OAR-Tool-Redux](https://img.shields.io/badge/Latest%20release-OAR--Tool--Redux%20v1.2.1-3b8ed0?style=for-the-badge)](https://github.com/n3vzery/OAR-Tool-Redux/releases/latest)
+[![OAR-Tool-Redux](https://img.shields.io/github/v/release/n3vzery/OAR-Tool-Redux?style=for-the-badge&label=Latest%20release&labelColor=1a1a2e&color=3b8ed0)](https://github.com/n3vzery/OAR-Tool-Redux/releases/latest)
 
 </div>
