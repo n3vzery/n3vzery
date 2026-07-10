@@ -57,7 +57,7 @@ Forking, improving, and shipping things that actually work.
 
 <p>
   <img src="https://img.shields.io/github/followers/n3vzery?style=for-the-badge&amp;labelColor=1a1a2e&amp;color=3b8ed0&amp;logo=github" alt="Followers" />
-  <img src="https://img.shields.io/badge/Public%20Repos-7-3b8ed0?style=for-the-badge&amp;labelColor=1a1a2e&amp;logo=github" alt="Public repos" />
+  <img src="https://img.shields.io/badge/Public%20Repos-8-3b8ed0?style=for-the-badge&amp;labelColor=1a1a2e&amp;logo=github" alt="Public repos" />
 </p>
 
 <p>
