@@ -262,12 +262,17 @@ def shields_url(
 
 
 def static_badge(label: str, message: str, *, style: str = "for-the-badge") -> str:
-    safe_label = urllib.parse.quote(label)
-    safe_message = urllib.parse.quote(str(message))
-    return (
-        "https://img.shields.io/badge/"
-        f"{safe_label}-{safe_message}-3b8ed0?style={style}&labelColor=1a1a2e&logo=github"
+    params = urllib.parse.urlencode(
+        {
+            "label": label,
+            "message": str(message),
+            "color": "3b8ed0",
+            "style": style,
+            "labelColor": "1a1a2e",
+            "logo": "github",
+        }
     )
+    return f"https://img.shields.io/badge?{params}"
 
 
 def shields_img(service: str, alt: str, *, label: str | None = None) -> str:
