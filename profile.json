@@ -16,8 +16,13 @@
       "stack": "JavaScript"
     },
     {
-      "repo": "tg-ws-proxy-linux-wayland",
-      "stack": "Python"
+      "repo": "tg-ws-proxy",
+      "stack": "Python",
+      "description": "Local MTProto proxy server for partial bypassing of Telegram loading"
+    },
+    {
+      "repo": "dislocation",
+      "stack": "C++"
     },
     {
       "repo": "PIN-Generator",
@@ -36,6 +41,7 @@
   ],
   "stats_repos": [
     "OAR-Tool-Redux",
-    "nztool_oar"
+    "nztool_oar",
+    "tg-ws-proxy"
   ]
 }
