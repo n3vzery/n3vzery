@@ -9,7 +9,7 @@ import sys
 import urllib.error
 import urllib.parse
 import urllib.request
-from datetime import datetime
+from datetime import UTC, datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -246,43 +246,57 @@ def discover_release_repos(
     return releases[:max_release_badges]
 
 
-def shields_url(
-    service: str,
+def escape_shields_text(text: str) -> str:
+    return str(text).replace("-", "--").replace("_", "__")
+
+
+def static_badge(
+    label: str,
+    message: str,
     *,
     style: str = "for-the-badge",
-    label: str | None = None,
+    logo: str | None = "github",
 ) -> str:
+    label_part = escape_shields_text(label).replace(" ", "%20")
+    message_part = escape_shields_text(message).replace(" ", "%20")
     url = (
-        f"https://img.shields.io/{service}"
-        f"?style={style}&labelColor=1a1a2e&color=3b8ed0&logo=github"
+        f"https://img.shields.io/badge/{label_part}-{message_part}-3b8ed0"
+        f"?style={style}&labelColor=1a1a2e"
     )
-    if label:
-        url += f"&label={urllib.parse.quote(label)}"
+    if logo:
+        url += f"&logo={logo}"
     return url
 
 
-def static_badge(label: str, message: str, *, style: str = "for-the-badge") -> str:
-    params = urllib.parse.urlencode(
-        {
-            "label": label,
-            "message": str(message),
-            "color": "3b8ed0",
-            "style": style,
-            "labelColor": "1a1a2e",
-            "logo": "github",
-        }
-    )
-    return f"https://img.shields.io/badge?{params}"
-
-
-def shields_img(service: str, alt: str, *, label: str | None = None) -> str:
-    src = shields_url(service, label=label).replace("&", "&amp;")
-    return f'<img src="{src}" alt="{alt}" />'
-
-
-def static_img(label: str, message: str, alt: str) -> str:
+def badge_img(label: str, message: str, alt: str) -> str:
     src = static_badge(label, message).replace("&", "&amp;")
     return f'<img src="{src}" alt="{alt}" />'
+
+
+def format_commit_age(pushed_at: str | None) -> str:
+    if not pushed_at:
+        return "n/a"
+    pushed = parse_github_time(pushed_at)
+    now = datetime.now(UTC)
+    days = (now.date() - pushed.date()).days
+    if days == 0:
+        return "today"
+    if days == 1:
+        return "yesterday"
+    if days < 7:
+        return f"{days}d ago"
+    return pushed.strftime("%b %d")
+
+
+def fetch_release_downloads(username: str, repo: str) -> int:
+    data = api_request(f"{API}/repos/{username}/{repo}/releases?per_page=100")
+    if not isinstance(data, list):
+        return 0
+    total = 0
+    for release in data:
+        for asset in release.get("assets", []):
+            total += asset.get("download_count", 0)
+    return total
 
 
 def build_release_badges(releases: list[dict]) -> str:
@@ -329,29 +343,34 @@ def select_stats_repos(
     return [repo["name"] for repo in candidates[:max_stats]]
 
 
-def build_stats_badges(username: str, stats_repos: list[str]) -> str:
+def build_stats_badges(
+    username: str,
+    stats_repos: list[str],
+    indexed: dict[str, dict],
+) -> str:
     user = fetch_user(username) or {}
+    followers = user.get("followers", 0)
     public_repos = user.get("public_repos", 0)
 
     account = "\n".join(
         [
-            f"  {shields_img(f'github/followers/{username}', 'Followers')}",
-            f"  {static_img('Public Repos', public_repos, 'Public repos')}",
+            f"  {badge_img('Followers', followers, 'Followers')}",
+            f"  {badge_img('Public Repos', public_repos, 'Public repos')}",
         ]
     )
 
     stars = "\n".join(
-        f"  {shields_img(f'github/stars/{username}/{repo}', f'{repo} stars', label=repo)}"
+        f"  {badge_img(repo, indexed.get(repo, {}).get('stargazers_count', 0), f'{repo} stars')}"
         for repo in stats_repos
     )
 
     activity = "\n".join(
-        f"  {shields_img(f'github/last-commit/{username}/{repo}', f'{repo} last commit', label=f'{repo} commit')}"
+        f"  {badge_img(f'{repo} commit', format_commit_age(indexed.get(repo, {}).get('pushed_at')), f'{repo} last commit')}"
         for repo in stats_repos
     )
 
     downloads = "\n".join(
-        f"  {shields_img(f'github/downloads/{username}/{repo}/total', f'{repo} downloads', label=f'{repo} dl')}"
+        f"  {badge_img(f'{repo} dl', fetch_release_downloads(username, repo), f'{repo} downloads')}"
         for repo in stats_repos
     )
 
@@ -406,7 +425,7 @@ def main() -> int:
         {
             "FEATURED_PROJECTS_TABLE": build_featured_table(username, featured),
             "RELEASE_BADGES": build_release_badges(releases),
-            "STATS_BADGES": build_stats_badges(username, stats_repos),
+            "STATS_BADGES": build_stats_badges(username, stats_repos, repo_by_name(repos)),
         },
     )
 
