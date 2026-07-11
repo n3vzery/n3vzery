@@ -64,19 +64,19 @@ Forking, improving, and shipping things that actually work.
 <p>
   <img src="https://img.shields.io/github/stars/n3vzery/OAR-Tool-Redux?style=for-the-badge&amp;labelColor=1a1a2e&amp;color=3b8ed0&amp;logo=github&amp;label=OAR-Tool-Redux" alt="OAR-Tool-Redux stars" />
   <img src="https://img.shields.io/github/stars/n3vzery/nztool_oar?style=for-the-badge&amp;labelColor=1a1a2e&amp;color=3b8ed0&amp;logo=github&amp;label=nztool_oar" alt="nztool_oar stars" />
-  <img src="https://img.shields.io/github/stars/n3vzery/tg-ws-proxy?style=for-the-badge&amp;labelColor=1a1a2e&amp;color=3b8ed0&amp;logo=github&amp;label=tg-ws-proxy" alt="tg-ws-proxy stars" />
+  <img src="https://img.shields.io/github/stars/n3vzery/google-clean-search?style=for-the-badge&amp;labelColor=1a1a2e&amp;color=3b8ed0&amp;logo=github&amp;label=google-clean-search" alt="google-clean-search stars" />
 </p>
 
 <p>
   <img src="https://img.shields.io/github/last-commit/n3vzery/OAR-Tool-Redux?style=for-the-badge&amp;labelColor=1a1a2e&amp;color=3b8ed0&amp;logo=github&amp;label=OAR-Tool-Redux%20commit" alt="OAR-Tool-Redux last commit" />
   <img src="https://img.shields.io/github/last-commit/n3vzery/nztool_oar?style=for-the-badge&amp;labelColor=1a1a2e&amp;color=3b8ed0&amp;logo=github&amp;label=nztool_oar%20commit" alt="nztool_oar last commit" />
-  <img src="https://img.shields.io/github/last-commit/n3vzery/tg-ws-proxy?style=for-the-badge&amp;labelColor=1a1a2e&amp;color=3b8ed0&amp;logo=github&amp;label=tg-ws-proxy%20commit" alt="tg-ws-proxy last commit" />
+  <img src="https://img.shields.io/github/last-commit/n3vzery/google-clean-search?style=for-the-badge&amp;labelColor=1a1a2e&amp;color=3b8ed0&amp;logo=github&amp;label=google-clean-search%20commit" alt="google-clean-search last commit" />
 </p>
 
 <p>
   <img src="https://img.shields.io/github/downloads/n3vzery/OAR-Tool-Redux/total?style=for-the-badge&amp;labelColor=1a1a2e&amp;color=3b8ed0&amp;logo=github&amp;label=OAR-Tool-Redux%20dl" alt="OAR-Tool-Redux downloads" />
   <img src="https://img.shields.io/github/downloads/n3vzery/nztool_oar/total?style=for-the-badge&amp;labelColor=1a1a2e&amp;color=3b8ed0&amp;logo=github&amp;label=nztool_oar%20dl" alt="nztool_oar downloads" />
-  <img src="https://img.shields.io/github/downloads/n3vzery/tg-ws-proxy/total?style=for-the-badge&amp;labelColor=1a1a2e&amp;color=3b8ed0&amp;logo=github&amp;label=tg-ws-proxy%20dl" alt="tg-ws-proxy downloads" />
+  <img src="https://img.shields.io/github/downloads/n3vzery/google-clean-search/total?style=for-the-badge&amp;labelColor=1a1a2e&amp;color=3b8ed0&amp;logo=github&amp;label=google-clean-search%20dl" alt="google-clean-search downloads" />
 </p>
 
 </div>
@@ -97,7 +97,9 @@ Forking, improving, and shipping things that actually work.
 
 If you like my work, a star on any repo is always appreciated.
 
-[![OAR-Tool-Redux](https://img.shields.io/github/v/release/n3vzery/OAR-Tool-Redux?style=for-the-badge&labelColor=1a1a2e&color=3b8ed0&logo=github)](https://github.com/n3vzery/OAR-Tool-Redux/releases/latest)
-[![nztool_oar](https://img.shields.io/github/v/release/n3vzery/nztool_oar?style=for-the-badge&labelColor=1a1a2e&color=3b8ed0&logo=github)](https://github.com/n3vzery/nztool_oar/releases/latest)
+[![OAR-Tool-Redux 1.4.2](https://img.shields.io/badge/OAR-Tool-Redux-1.4.2-3b8ed0?style=for-the-badge&labelColor=1a1a2e&logo=github)](https://github.com/n3vzery/OAR-Tool-Redux/releases/tag/v1.4.2)
+[![nztool_oar 3.4.7](https://img.shields.io/badge/nztool_oar-3.4.7-3b8ed0?style=for-the-badge&labelColor=1a1a2e&logo=github)](https://github.com/n3vzery/nztool_oar/releases/tag/v3.4.7)
+[![google-clean-search 4.2.1](https://img.shields.io/badge/google-clean-search-4.2.1-3b8ed0?style=for-the-badge&labelColor=1a1a2e&logo=github)](https://github.com/n3vzery/google-clean-search/releases/tag/v4.2.1)
+[![tg-ws-proxy 1.8.1](https://img.shields.io/badge/tg-ws-proxy-1.8.1-3b8ed0?style=for-the-badge&labelColor=1a1a2e&logo=github)](https://github.com/n3vzery/tg-ws-proxy/releases/tag/v1.8.1)
 
 </div>

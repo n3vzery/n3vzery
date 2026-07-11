@@ -1,5 +1,9 @@
 {
   "username": "n3vzery",
+  "exclude_repos": ["n3vzery"],
+  "max_featured": 6,
+  "max_stats_repos": 3,
+  "max_release_badges": 4,
   "featured_projects": [
     {
       "repo": "OAR-Tool-Redux",
@@ -28,20 +32,5 @@
       "repo": "PIN-Generator",
       "stack": "Python"
     }
-  ],
-  "release_badges": [
-    {
-      "repo": "OAR-Tool-Redux",
-      "label": "OAR-Tool-Redux"
-    },
-    {
-      "repo": "nztool_oar",
-      "label": "nztool_oar"
-    }
-  ],
-  "stats_repos": [
-    "OAR-Tool-Redux",
-    "nztool_oar",
-    "tg-ws-proxy"
   ]
 }
