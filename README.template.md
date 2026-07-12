@@ -1,11 +1,12 @@
 <div align="center">
 
-# Hi, I'm nevzery
+# Hi, I'm n3vzery
 
-### Developer · Tooling · Privacy · Game utilities
+### Developer | Tooling | Privacy | Game utilities
 
-[![Profile views](https://komarev.com/ghpvc/?username=n3vzery&color=3b8ed0&style=for-the-badge&label=PROFILE+VIEWS)](https://github.com/n3vzery)
-[![GitHub followers](https://img.shields.io/github/followers/n3vzery?style=for-the-badge&color=3b8ed0&labelColor=1a1a2e)](https://github.com/n3vzery?tab=followers)
+[![GitLab profile](https://img.shields.io/badge/GitLab-n3vzery-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)](https://gitlab.com/n3vzery)
+[![Profile README](https://img.shields.io/badge/Profile-README-3b8ed0?style=for-the-badge&logo=readme&logoColor=white&labelColor=1a1a2e)](https://gitlab.com/n3vzery/n3vzery)
+[![Latest release](https://img.shields.io/badge/nztool__oar-v3.5.0-3b8ed0?style=for-the-badge&logo=gitlab&logoColor=white&labelColor=1a1a2e)](https://gitlab.com/n3vzery/nztool_oar/-/releases/v3.5.0)
 
 </div>
 
@@ -20,48 +21,46 @@ Forking, improving, and shipping things that actually work.
 
 - Building utilities for **One Armed Robber** and related tooling
 - Interested in **privacy**, **network tools**, and clean desktop apps
-- Comfortable with **Python**, **Rust**, and **JavaScript**
-- Open to collaboration and useful pull requests
+- Comfortable with **Python**, **Rust**, **JavaScript**, and **C++**
+- Moving active public work to **GitLab**
 
 ---
 
-## Featured projects
+## Featured GitLab projects
 
-{{FEATURED_PROJECTS_TABLE}}
+| Project | Description | Stack |
+| :--- | :--- | :---: |
+| [**nztool_oar**](https://gitlab.com/n3vzery/nztool_oar) | Macro utility for One Armed Robber with hotkeys, themes, presets, update checks, and a Windows desktop UI | `Rust` |
+| [**dislocation**](https://gitlab.com/n3vzery/dislocation) | Cross-platform GUI proxy utility empowered by sing-box | `C++` |
+| [**PIN-Generator**](https://gitlab.com/n3vzery/PIN-Generator) | Secure PIN generator that filters predictable combinations and scores existing PINs | `Python` |
+| [**paster**](https://gitlab.com/n3vzery/paster) | Small utility project migrated to GitLab | `Code` |
 
 ---
 
 ## Tech stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,rust,js,git,github,vscode,linux&perline=7" alt="Tech stack" />
+  <img src="https://skillicons.dev/icons?i=python,rust,js,cpp,git,gitlab,vscode,linux,windows&perline=9" alt="Tech stack" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/CustomTkinter-Desktop%20UI-3b8ed0?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Nuitka-Build-1a1a2e?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Windows-Tooling-0078D6?style=for-the-badge&logo=windows&logoColor=white" />
+  <img src="https://img.shields.io/badge/Desktop%20tools-Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows tooling" />
+  <img src="https://img.shields.io/badge/Game%20utilities-One%20Armed%20Robber-3b8ed0?style=for-the-badge&labelColor=1a1a2e" alt="Game utilities" />
+  <img src="https://img.shields.io/badge/Privacy-Network%20tools-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="Privacy and network tools" />
 </p>
 
 ---
 
-## GitHub stats
+## Current GitLab focus
 
-<div align="center">
-
-{{STATS_BADGES}}
-
-</div>
+| Area | Status |
+| :--- | :--- |
+| Profile | [n3vzery](https://gitlab.com/n3vzery) |
+| Main release | [nztool_oar v3.5.0](https://gitlab.com/n3vzery/nztool_oar/-/releases/v3.5.0) |
+| Main branch | [`nztool_oar/main`](https://gitlab.com/n3vzery/nztool_oar/-/tree/main) |
+| Public projects | `nztool_oar`, `dislocation`, `PIN-Generator`, `paster` |
 
 ---
-
-## Contribution graph
-
-<div align="center">
-
-<img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/n3vzery/n3vzery/main/output/github-contribution-grid-snake-dark.svg" />
-
-</div>
 
 <div align="center">
 
@@ -69,6 +68,8 @@ Forking, improving, and shipping things that actually work.
 
 If you like my work, a star on any repo is always appreciated.
 
-{{RELEASE_BADGES}}
+[![nztool_oar 3.5.0](https://img.shields.io/badge/nztool__oar-3.5.0-3b8ed0?style=for-the-badge&labelColor=1a1a2e&logo=gitlab)](https://gitlab.com/n3vzery/nztool_oar/-/releases/v3.5.0)
+[![dislocation](https://img.shields.io/badge/dislocation-dev-FC6D26?style=for-the-badge&labelColor=1a1a2e&logo=gitlab)](https://gitlab.com/n3vzery/dislocation)
+[![PIN-Generator](https://img.shields.io/badge/PIN--Generator-main-3b8ed0?style=for-the-badge&labelColor=1a1a2e&logo=gitlab)](https://gitlab.com/n3vzery/PIN-Generator)
 
 </div>

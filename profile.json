@@ -6,31 +6,24 @@
   "max_release_badges": 4,
   "featured_projects": [
     {
-      "repo": "OAR-Tool-Redux",
-      "stack": "Python",
-      "description": "Save editor for One Armed Robber with Max All, quick presets, restore backup, and save value preview"
-    },
-    {
       "repo": "nztool_oar",
       "stack": "Rust",
-      "description": "Macro utility for One Armed Robber with hotkeys, themes, presets, and auto-update"
-    },
-    {
-      "repo": "google-clean-search",
-      "stack": "JavaScript"
-    },
-    {
-      "repo": "tg-ws-proxy",
-      "stack": "Python",
-      "description": "Local MTProto proxy server for partial bypassing of Telegram loading"
+      "description": "Macro utility for One Armed Robber with hotkeys, themes, presets, update checks, and a Windows desktop UI"
     },
     {
       "repo": "dislocation",
-      "stack": "C++"
+      "stack": "C++",
+      "description": "Cross-platform GUI proxy utility empowered by sing-box"
     },
     {
       "repo": "PIN-Generator",
-      "stack": "Python"
+      "stack": "Python",
+      "description": "Secure PIN generator that filters predictable combinations and scores existing PINs"
+    },
+    {
+      "repo": "paster",
+      "stack": "Code",
+      "description": "Small utility project migrated to GitLab"
     }
   ]
 }
