@@ -30,7 +30,10 @@ Forking, improving, and shipping things that actually work.
 
 | Project | Description | Stack |
 | :--- | :--- | :---: |
+| [**OAR-Tool-Redux**](https://gitlab.com/n3vzery/OAR-Tool-Redux) | Save editor for One Armed Robber with quick presets, backup restore, and save value preview | `Python` |
 | [**nztool_oar**](https://gitlab.com/n3vzery/nztool_oar) | Macro utility for One Armed Robber with hotkeys, themes, presets, update checks, and a Windows desktop UI | `Rust` |
+| [**tg-ws-proxy**](https://gitlab.com/n3vzery/tg-ws-proxy) | Telegram WebSocket proxy with cross-platform builds and release history | `Python` |
+| [**tg-ws-proxy-linux-wayland**](https://gitlab.com/n3vzery/tg-ws-proxy-linux-wayland) | Linux/Wayland focused fork of tg-ws-proxy | `Python` |
 | [**dislocation**](https://gitlab.com/n3vzery/dislocation) | Cross-platform GUI proxy utility empowered by sing-box | `C++` |
 | [**PIN-Generator**](https://gitlab.com/n3vzery/PIN-Generator) | Secure PIN generator that filters predictable combinations and scores existing PINs | `Python` |
 | [**paster**](https://gitlab.com/n3vzery/paster) | Small utility project migrated to GitLab | `Code` |
@@ -58,7 +61,7 @@ Forking, improving, and shipping things that actually work.
 | Profile | [n3vzery](https://gitlab.com/n3vzery) |
 | Main release | [nztool_oar v3.5.0](https://gitlab.com/n3vzery/nztool_oar/-/releases/v3.5.0) |
 | Main branch | [`nztool_oar/main`](https://gitlab.com/n3vzery/nztool_oar/-/tree/main) |
-| Public projects | `nztool_oar`, `dislocation`, `PIN-Generator`, `paster` |
+| Public projects | `nztool_oar`, `OAR-Tool-Redux`, `tg-ws-proxy`, `tg-ws-proxy-linux-wayland`, `google-clean-search`, `dislocation`, `PIN-Generator`, `paster` |
 
 ---
 
@@ -69,6 +72,8 @@ Forking, improving, and shipping things that actually work.
 If you like my work, a star on any repo is always appreciated.
 
 [![nztool_oar 3.5.0](https://img.shields.io/badge/nztool__oar-3.5.0-3b8ed0?style=for-the-badge&labelColor=1a1a2e&logo=gitlab)](https://gitlab.com/n3vzery/nztool_oar/-/releases/v3.5.0)
+[![OAR-Tool-Redux 2.0](https://img.shields.io/badge/OAR--Tool--Redux-2.0-FC6D26?style=for-the-badge&labelColor=1a1a2e&logo=gitlab)](https://gitlab.com/n3vzery/OAR-Tool-Redux/-/tags/v2.0)
+[![tg-ws-proxy 1.8.1](https://img.shields.io/badge/tg--ws--proxy-1.8.1-3b8ed0?style=for-the-badge&labelColor=1a1a2e&logo=gitlab)](https://gitlab.com/n3vzery/tg-ws-proxy/-/tags/v1.8.1)
 [![dislocation](https://img.shields.io/badge/dislocation-dev-FC6D26?style=for-the-badge&labelColor=1a1a2e&logo=gitlab)](https://gitlab.com/n3vzery/dislocation)
 [![PIN-Generator](https://img.shields.io/badge/PIN--Generator-main-3b8ed0?style=for-the-badge&labelColor=1a1a2e&logo=gitlab)](https://gitlab.com/n3vzery/PIN-Generator)
 

@@ -6,9 +6,24 @@
   "max_release_badges": 4,
   "featured_projects": [
     {
+      "repo": "OAR-Tool-Redux",
+      "stack": "Python",
+      "description": "Save editor for One Armed Robber with quick presets, backup restore, and save value preview"
+    },
+    {
       "repo": "nztool_oar",
       "stack": "Rust",
       "description": "Macro utility for One Armed Robber with hotkeys, themes, presets, update checks, and a Windows desktop UI"
+    },
+    {
+      "repo": "tg-ws-proxy",
+      "stack": "Python",
+      "description": "Telegram WebSocket proxy with cross-platform builds and release history"
+    },
+    {
+      "repo": "tg-ws-proxy-linux-wayland",
+      "stack": "Python",
+      "description": "Linux/Wayland focused fork of tg-ws-proxy"
     },
     {
       "repo": "dislocation",
