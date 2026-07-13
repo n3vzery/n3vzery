@@ -4,9 +4,11 @@
 
 ### Developer | Tooling | Privacy | Game utilities
 
+Main public profile now lives on **GitLab**: [gitlab.com/n3vzery](https://gitlab.com/n3vzery)
+
 [![GitLab profile](https://img.shields.io/badge/GitLab-n3vzery-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)](https://gitlab.com/n3vzery)
 [![Profile README](https://img.shields.io/badge/Profile-README-3b8ed0?style=for-the-badge&logo=readme&logoColor=white&labelColor=1a1a2e)](https://gitlab.com/n3vzery/n3vzery)
-[![Latest release](https://img.shields.io/badge/nztool__oar-v3.5.0-3b8ed0?style=for-the-badge&logo=gitlab&logoColor=white&labelColor=1a1a2e)](https://gitlab.com/n3vzery/nztool_oar/-/releases/v3.5.0)
+[![Latest release](https://img.shields.io/badge/nztool__oar-v3.5.1-3b8ed0?style=for-the-badge&logo=gitlab&logoColor=white&labelColor=1a1a2e)](https://gitlab.com/n3vzery/nztool_oar/-/releases/v3.5.1)
 
 </div>
 
@@ -59,7 +61,7 @@ Forking, improving, and shipping things that actually work.
 | Area | Status |
 | :--- | :--- |
 | Profile | [n3vzery](https://gitlab.com/n3vzery) |
-| Main release | [nztool_oar v3.5.0](https://gitlab.com/n3vzery/nztool_oar/-/releases/v3.5.0) |
+| Main release | [nztool_oar v3.5.1](https://gitlab.com/n3vzery/nztool_oar/-/releases/v3.5.1) |
 | Main branch | [`nztool_oar/main`](https://gitlab.com/n3vzery/nztool_oar/-/tree/main) |
 | Public projects | `nztool_oar`, `OAR-Tool-Redux`, `tg-ws-proxy`, `tg-ws-proxy-linux-wayland`, `google-clean-search`, `dislocation`, `PIN-Generator`, `paster` |
 
@@ -71,10 +73,10 @@ Forking, improving, and shipping things that actually work.
 
 If you like my work, a star on any repo is always appreciated.
 
-[![nztool_oar 3.5.0](https://img.shields.io/badge/nztool__oar-3.5.0-3b8ed0?style=for-the-badge&labelColor=1a1a2e&logo=gitlab)](https://gitlab.com/n3vzery/nztool_oar/-/releases/v3.5.0)
-[![OAR-Tool-Redux 2.0](https://img.shields.io/badge/OAR--Tool--Redux-2.0-FC6D26?style=for-the-badge&labelColor=1a1a2e&logo=gitlab)](https://gitlab.com/n3vzery/OAR-Tool-Redux/-/tags/v2.0)
+[![nztool_oar 3.5.1](https://img.shields.io/badge/nztool__oar-3.5.1-3b8ed0?style=for-the-badge&labelColor=1a1a2e&logo=gitlab)](https://gitlab.com/n3vzery/nztool_oar/-/releases/v3.5.1)
+[![OAR-Tool-Redux 1.5.0](https://img.shields.io/badge/OAR--Tool--Redux-1.5.0-FC6D26?style=for-the-badge&labelColor=1a1a2e&logo=gitlab)](https://gitlab.com/n3vzery/OAR-Tool-Redux/-/releases/v1.5.0)
 [![tg-ws-proxy 1.8.1](https://img.shields.io/badge/tg--ws--proxy-1.8.1-3b8ed0?style=for-the-badge&labelColor=1a1a2e&logo=gitlab)](https://gitlab.com/n3vzery/tg-ws-proxy/-/tags/v1.8.1)
-[![dislocation](https://img.shields.io/badge/dislocation-dev-FC6D26?style=for-the-badge&labelColor=1a1a2e&logo=gitlab)](https://gitlab.com/n3vzery/dislocation)
+[![dislocation 1.0.1](https://img.shields.io/badge/dislocation-1.0.1-FC6D26?style=for-the-badge&labelColor=1a1a2e&logo=gitlab)](https://gitlab.com/n3vzery/dislocation/-/releases/v1.0.1)
 [![PIN-Generator](https://img.shields.io/badge/PIN--Generator-main-3b8ed0?style=for-the-badge&labelColor=1a1a2e&logo=gitlab)](https://gitlab.com/n3vzery/PIN-Generator)
 
 </div>
