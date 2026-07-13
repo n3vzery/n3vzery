@@ -4,6 +4,8 @@
 
 ### Developer | Tooling | Privacy | Game utilities
 
+Main public profile now lives on GitLab: gitlab.com/n3vzery
+
 [![GitLab profile](https://img.shields.io/badge/GitLab-n3vzery-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)](https://gitlab.com/n3vzery)
 [![Profile README](https://img.shields.io/badge/Profile-README-3b8ed0?style=for-the-badge&logo=readme&logoColor=white&labelColor=1a1a2e)](https://gitlab.com/n3vzery/n3vzery)
 [![Latest release](https://img.shields.io/badge/nztool__oar-v3.5.0-3b8ed0?style=for-the-badge&logo=gitlab&logoColor=white&labelColor=1a1a2e)](https://gitlab.com/n3vzery/nztool_oar/-/releases/v3.5.0)
