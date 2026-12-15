@@ -1,6 +1,6 @@
 # n3vzery
 
-Rust and C++ developer. I build messenger mods, speedrun tools, and small utilities for Windows and Linux.
+Rust and C++ developer. I build messenger mods, AI tooling, speedrun tools, and small utilities for Windows and Linux.
 
 [Codeberg](https://codeberg.org/nevzery) · [GitLab](https://gitlab.com/n3vzery) · [speedrun.com](https://www.speedrun.com/users/nevzery) · Discord: n3vzery
 
@@ -8,6 +8,7 @@ Rust and C++ developer. I build messenger mods, speedrun tools, and small utilit
 
 | Project | Description | Stack |
 | :--- | :--- | :---: |
+| [**muse-pc-use**](https://github.com/n3vzery/muse-pc-use) | Rust agent that gives Muse hands on your Windows PC: files, shell, live terminal, screenshots and clicks, with Observe/Approve/Auto/Turbo modes | `Rust` |
 | [**SelfMax**](https://github.com/n3vzery/SelfMax) | MAX messenger mod: telemetry cut out, per-chat end-to-end encryption via /smx commands | `Smali` |
 | [**kilogram**](https://github.com/n3vzery/kilogram) | Telegram Desktop fork with built-in tg-ws-proxy and interface tweaks | `C++` |
 | [**tg-ws-proxy-linux-wayland**](https://github.com/n3vzery/tg-ws-proxy-linux-wayland) | Local MTProto proxy for Telegram Desktop on Linux, GTK4 interface, Wayland support | `Python` |
@@ -20,7 +21,7 @@ Rust and C++ developer. I build messenger mods, speedrun tools, and small utilit
 ## Latest releases
 
 [![SelfMax 1.1.1](https://img.shields.io/badge/SelfMax-1.1.1-3b8ed0?style=for-the-badge&labelColor=1a1a2e&logo=github)](https://github.com/n3vzery/SelfMax/releases/tag/v1.1.1)
-[![kilogram 7.5.3-kg1](https://img.shields.io/badge/kilogram-7.5.3--kg1-3b8ed0?style=for-the-badge&labelColor=1a1a2e&logo=github)](https://github.com/n3vzery/kilogram/releases/tag/v7.5.3-kg1)
+[![kilogram 7.5.3-kg3](https://img.shields.io/badge/kilogram-7.5.3--kg3-3b8ed0?style=for-the-badge&labelColor=1a1a2e&logo=github)](https://github.com/n3vzery/kilogram/releases/tag/v7.5.3-kg3)
 [![tg-ws-proxy-linux-wayland 1.12.0](https://img.shields.io/badge/tg--ws--proxy--linux--wayland-1.12.0-3b8ed0?style=for-the-badge&labelColor=1a1a2e&logo=github)](https://github.com/n3vzery/tg-ws-proxy-linux-wayland/releases/tag/v1.12.0)
 [![nztool_oar 26.12.2](https://img.shields.io/badge/nztool__oar-26.12.2-3b8ed0?style=for-the-badge&labelColor=1a1a2e&logo=github)](https://github.com/n3vzery/nztool_oar/releases/tag/v26.12.2)
 

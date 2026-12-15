@@ -1,6 +1,6 @@
 # n3vzery
 
-Rust and C++ developer. I build messenger mods, speedrun tools, and small utilities for Windows and Linux.
+Rust and C++ developer. I build messenger mods, AI tooling, speedrun tools, and small utilities for Windows and Linux.
 
 [Codeberg](https://codeberg.org/nevzery) · [GitLab](https://gitlab.com/n3vzery) · [speedrun.com](https://www.speedrun.com/users/nevzery) · Discord: n3vzery
 
