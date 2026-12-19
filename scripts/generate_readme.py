@@ -299,6 +299,36 @@ def fetch_release_downloads(username: str, repo: str) -> int:
     return total
 
 
+def build_project_categories(username: str, categories: list[dict]) -> str:
+    sections = []
+    for category in categories:
+        lines = [
+            f"## {category['title']}",
+            "",
+            "| Project | Description | Language |",
+            "| :--- | :--- | :---: |",
+        ]
+        for project in category["projects"]:
+            repo = project["repo"]
+            lines.append(
+                f"| [**{repo}**](https://github.com/{username}/{repo}) "
+                f"| {project['description']} | `{project['language']}` |"
+            )
+        sections.append("\n".join(lines))
+    return "\n\n".join(sections)
+
+
+def build_dynamic_release_badges(username: str, repos: list[str]) -> str:
+    lines = []
+    for repo in repos:
+        img = (
+            f"https://img.shields.io/github/v/release/{username}/{repo}"
+            f"?style=flat-square&label={repo}&color=3b8ed0&labelColor=1a1a2e"
+        )
+        lines.append(f"[![{repo}]({img})](https://github.com/{username}/{repo}/releases/latest)")
+    return "\n".join(lines)
+
+
 def build_release_badges(releases: list[dict]) -> str:
     if not releases:
         return "_No published releases yet._"
@@ -406,29 +436,36 @@ def main() -> int:
     template = TEMPLATE.read_text(encoding="utf-8")
     username = profile["username"]
 
-    repos = fetch_user_repos(username)
-    featured = select_featured_projects(username, profile, repos)
-    releases = discover_release_repos(username, repos, profile, featured)
-    stats_repos = select_stats_repos(profile, repos, username, featured)
+    mapping: dict[str, str] = {}
+    if "{{PROJECT_CATEGORIES}}" in template:
+        mapping["PROJECT_CATEGORIES"] = build_project_categories(
+            username, profile["categories"]
+        )
+    if "{{RELEASE_BADGES}}" in template and profile.get("release_badges"):
+        mapping["RELEASE_BADGES"] = build_dynamic_release_badges(
+            username, profile["release_badges"]
+        )
 
-    print(f"featured projects: {', '.join(p['repo'] for p in featured)}", file=sys.stderr)
-    print(
-        "releases: "
-        + ", ".join(f"{r['repo']}@{r['tag']}" for r in releases)
-        or "none",
-        file=sys.stderr,
-    )
-    print(f"stats repos: {', '.join(stats_repos)}", file=sys.stderr)
+    needs_api = any(
+        placeholder in template
+        for placeholder in ("{{FEATURED_PROJECTS_TABLE}}", "{{STATS_BADGES}}")
+    ) or ("{{RELEASE_BADGES}}" in template and "RELEASE_BADGES" not in mapping)
+    if needs_api:
+        repos = fetch_user_repos(username)
+        featured = select_featured_projects(username, profile, repos)
+        print(f"featured projects: {', '.join(p['repo'] for p in featured)}", file=sys.stderr)
+        if "{{FEATURED_PROJECTS_TABLE}}" in template:
+            mapping["FEATURED_PROJECTS_TABLE"] = build_featured_table(username, featured)
+        if "{{RELEASE_BADGES}}" in template and "RELEASE_BADGES" not in mapping:
+            releases = discover_release_repos(username, repos, profile, featured)
+            mapping["RELEASE_BADGES"] = build_release_badges(releases)
+        if "{{STATS_BADGES}}" in template:
+            stats_repos = select_stats_repos(profile, repos, username, featured)
+            mapping["STATS_BADGES"] = build_stats_badges(
+                username, stats_repos, repo_by_name(repos)
+            )
 
-    output = render(
-        template,
-        {
-            "FEATURED_PROJECTS_TABLE": build_featured_table(username, featured),
-            "RELEASE_BADGES": build_release_badges(releases),
-            "STATS_BADGES": build_stats_badges(username, stats_repos, repo_by_name(repos)),
-        },
-    )
-
+    output = render(template, mapping)
     OUTPUT.write_text(output, encoding="utf-8", newline="\n")
     print(f"Wrote {OUTPUT}")
     return 0

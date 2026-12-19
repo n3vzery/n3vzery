@@ -1,1 +1,77 @@
-{"exclude_repos":["n3vzery"],"featured_projects":[{"description":"Rust agent that gives Muse hands on your Windows PC: files, shell, live terminal, screenshots and clicks, with Observe/Approve/Auto/Turbo modes","repo":"muse-pc-use","stack":"Rust"},{"description":"MAX messenger mod: telemetry cut out, per-chat end-to-end encryption via /smx commands","repo":"SelfMax","stack":"Smali"},{"description":"Telegram Desktop fork with built-in tg-ws-proxy and interface tweaks","repo":"kilogram","stack":"C++"},{"description":"Local MTProto proxy for Telegram Desktop on Linux, GTK4 interface, Wayland support","repo":"tg-ws-proxy-linux-wayland","stack":"Python"},{"description":"One-Armed Robber speedrun tool: macros, hotkeys, themes, auto-update","repo":"nztool_oar","stack":"Rust"},{"description":"Lightweight screen recorder for Windows, ObsLite fork focused on low lag","repo":"ObsLitePlus","stack":"Rust"},{"description":"VS Code and VSCodium extension: .sav save files open as editable JSON","repo":"sav-editor","stack":"JavaScript"},{"description":"Password generator as a Telegram Mini App, generation on-device","repo":"telegram-password-generator","stack":"JavaScript"},{"description":"Potato Mode for The Bonerooms speedruns: minimum graphics for maximum FPS, leaderboard-legal","repo":"BoneroomsSpeedrunMod","stack":"C#"}],"max_featured":9,"max_release_badges":4,"max_stats_repos":3,"username":"n3vzery"}
+{
+  "username": "n3vzery",
+  "categories": [
+    {
+      "title": "AI and developer tools",
+      "projects": [
+        {
+          "repo": "muse-pc-use",
+          "description": "Windows desktop agent for Muse with file access, shell commands, live terminals, screenshots and mouse control. Four permission modes: Observe, Approve, Auto and Turbo.",
+          "language": "Rust"
+        },
+        {
+          "repo": "rust-porting-skills",
+          "description": "Agent Skills for Rust migration, FFI safety, floating-point compatibility and performance benchmarking.",
+          "language": "Markdown"
+        },
+        {
+          "repo": "sav-editor",
+          "description": "VS Code and VSCodium extension that opens `.sav` files as editable JSON.",
+          "language": "JavaScript"
+        }
+      ]
+    },
+    {
+      "title": "Messaging",
+      "projects": [
+        {
+          "repo": "SelfMax",
+          "description": "MAX messenger mod with telemetry removed and per-chat end-to-end encryption through `/smx` commands.",
+          "language": "Smali"
+        },
+        {
+          "repo": "kilogram",
+          "description": "Telegram Desktop fork with a built-in WebSocket proxy and interface tweaks.",
+          "language": "C++"
+        },
+        {
+          "repo": "tg-ws-proxy-linux-wayland",
+          "description": "Local MTProto proxy for Telegram Desktop on Linux with a GTK4 interface and Wayland support.",
+          "language": "Python"
+        },
+        {
+          "repo": "telegram-password-generator",
+          "description": "Telegram Mini App that generates passwords locally on your device.",
+          "language": "JavaScript"
+        }
+      ]
+    },
+    {
+      "title": "Speedrunning and desktop utilities",
+      "projects": [
+        {
+          "repo": "nztool_oar",
+          "description": "Speedrun tool for One-Armed Robber with macros, configurable hotkeys, themes and automatic updates.",
+          "language": "Rust"
+        },
+        {
+          "repo": "BoneroomsSpeedrunMod",
+          "description": "Potato Mode for The Bonerooms. Reduces graphics settings to improve FPS during speedruns. Allowed on the leaderboard.",
+          "language": "C#"
+        },
+        {
+          "repo": "ObsLitePlus",
+          "description": "Lightweight Windows screen recorder based on ObsLite, focused on reducing recording lag.",
+          "language": "Rust"
+        }
+      ]
+    }
+  ],
+  "release_badges": [
+    "SelfMax",
+    "kilogram",
+    "tg-ws-proxy-linux-wayland",
+    "nztool_oar",
+    "rust-porting-skills"
+  ]
+}
