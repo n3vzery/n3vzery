@@ -33,9 +33,9 @@ Rust and C++ developer. I build messenger mods, AI tools, speedrun software and 
 
 [![SelfMax](https://img.shields.io/github/v/release/n3vzery/SelfMax?style=flat-square&label=SelfMax&color=3b8ed0&labelColor=1a1a2e)](https://github.com/n3vzery/SelfMax/releases/latest)
 [![kilogram](https://img.shields.io/github/v/release/n3vzery/kilogram?style=flat-square&label=kilogram&color=3b8ed0&labelColor=1a1a2e)](https://github.com/n3vzery/kilogram/releases/latest)
-[![tg-ws-proxy-linux-wayland](https://img.shields.io/github/v/release/n3vzery/tg-ws-proxy-linux-wayland?style=flat-square&label=tg--ws--proxy--linux--wayland&color=3b8ed0&labelColor=1a1a2e)](https://github.com/n3vzery/tg-ws-proxy-linux-wayland/releases/latest)
+[![tg-ws-proxy-linux-wayland](https://img.shields.io/github/v/release/n3vzery/tg-ws-proxy-linux-wayland?style=flat-square&label=tg-ws-proxy-linux-wayland&color=3b8ed0&labelColor=1a1a2e)](https://github.com/n3vzery/tg-ws-proxy-linux-wayland/releases/latest)
 [![nztool_oar](https://img.shields.io/github/v/release/n3vzery/nztool_oar?style=flat-square&label=nztool_oar&color=3b8ed0&labelColor=1a1a2e)](https://github.com/n3vzery/nztool_oar/releases/latest)
-[![rust-porting-skills](https://img.shields.io/github/v/release/n3vzery/rust-porting-skills?style=flat-square&label=rust--porting--skills&color=3b8ed0&labelColor=1a1a2e)](https://github.com/n3vzery/rust-porting-skills/releases/latest)
+[![rust-porting-skills](https://img.shields.io/github/v/release/n3vzery/rust-porting-skills?style=flat-square&label=rust-porting-skills&color=3b8ed0&labelColor=1a1a2e)](https://github.com/n3vzery/rust-porting-skills/releases/latest)
 
 ## Support
 
