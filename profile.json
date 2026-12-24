@@ -6,18 +6,18 @@
       "projects": [
         {
           "repo": "muse-pc-use",
-          "description": "Windows desktop agent for Muse with file access, shell commands, live terminals, screenshots and mouse control. Four permission modes: Observe, Approve, Auto and Turbo.",
+          "description": "Lets Muse operate a Windows PC: files, shell commands, live terminals, screenshots, mouse and keyboard. Four permission modes, from read-only Observe to Turbo.",
           "language": "Rust"
         },
         {
           "repo": "rust-porting-skills",
-          "description": "Agent Skills for Rust migration, FFI safety, floating-point compatibility and performance benchmarking.",
+          "description": "Agent Skills for porting code to Rust: migration steps, FFI safety, floating-point compatibility, benchmarking.",
           "language": "Markdown"
         },
         {
           "repo": "sav-editor",
-          "description": "VS Code and VSCodium extension that opens `.sav` files as editable JSON.",
-          "language": "JavaScript"
+          "description": "VS Code and rscode extension that opens game `.sav` files as editable JSON. Rust core compiled to WebAssembly.",
+          "language": "Rust / WASM"
         }
       ]
     },
@@ -26,52 +26,52 @@
       "projects": [
         {
           "repo": "SelfMax",
-          "description": "MAX messenger mod with telemetry removed and per-chat end-to-end encryption through `/smx` commands.",
+          "description": "MAX messenger mod with trackers removed and per-chat end-to-end encryption through `/smx` commands.",
           "language": "Smali"
         },
         {
           "repo": "kilogram",
-          "description": "Telegram Desktop fork with a built-in WebSocket proxy and interface tweaks.",
+          "description": "Telegram Desktop fork with a built-in WebSocket proxy for networks where Telegram is blocked, plus interface tweaks.",
           "language": "C++"
         },
         {
           "repo": "tg-ws-proxy-linux-wayland",
-          "description": "Local MTProto proxy for Telegram Desktop on Linux with a GTK4 interface and Wayland support.",
+          "description": "Local MTProto proxy for Telegram Desktop on Linux. GTK4 interface, works under Wayland.",
           "language": "Python"
         },
         {
           "repo": "telegram-password-generator",
-          "description": "Telegram Mini App that generates passwords locally on your device.",
+          "description": "Telegram Mini App that generates passwords on the device. Nothing leaves the phone.",
           "language": "JavaScript"
         }
       ]
     },
     {
-      "title": "Speedrunning and desktop utilities",
+      "title": "Desktop, Android and speedrunning",
       "projects": [
         {
+          "repo": "rusty-launcher",
+          "description": "Android home screen launcher. Rust core, native Views shell, Kotlin only where Android requires it.",
+          "language": "Rust / Kotlin"
+        },
+        {
           "repo": "nztool_oar",
-          "description": "Speedrun tool for One-Armed Robber with macros, configurable hotkeys, themes and automatic updates.",
+          "description": "Speedrun tool for One-Armed Robber: macros, configurable hotkeys, themes, automatic updates. Official tool of the mod team.",
           "language": "Rust"
         },
         {
           "repo": "BoneroomsSpeedrunMod",
-          "description": "Potato Mode for The Bonerooms. Reduces graphics settings to improve FPS during speedruns. Allowed on the leaderboard.",
+          "description": "Potato Mode for The Bonerooms. Drops graphics settings for higher FPS in runs. Allowed on the leaderboard.",
           "language": "C#"
-        },
-        {
-          "repo": "ObsLitePlus",
-          "description": "Lightweight Windows screen recorder based on ObsLite, focused on reducing recording lag.",
-          "language": "Rust"
         }
       ]
     }
   ],
   "release_badges": [
+    "muse-pc-use",
     "SelfMax",
     "kilogram",
-    "tg-ws-proxy-linux-wayland",
     "nztool_oar",
-    "rust-porting-skills"
+    "rusty-launcher"
   ]
 }
