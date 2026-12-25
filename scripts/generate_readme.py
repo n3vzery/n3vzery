@@ -80,11 +80,6 @@ def fetch_repo(username: str, repo: str) -> dict | None:
     return data if isinstance(data, dict) else None
 
 
-def fetch_latest_release(username: str, repo: str) -> dict | None:
-    data = api_request(f"{API}/repos/{username}/{repo}/releases/latest")
-    return data if isinstance(data, dict) else None
-
-
 def parse_github_time(value: str | None) -> datetime:
     if not value:
         return datetime.min
@@ -190,62 +185,6 @@ def build_featured_table(username: str, projects: list[dict]) -> str:
     return "\n".join(lines)
 
 
-def discover_release_repos(
-    username: str,
-    repos: list[dict],
-    profile: dict,
-    featured: list[dict],
-) -> list[dict]:
-    excluded = excluded_repos(profile, username)
-    include_forks = profile.get("include_forks_in_releases", False)
-    max_release_badges = profile.get("max_release_badges", 4)
-    manual = profile.get("release_badges")
-
-    if manual:
-        repo_names = [entry["repo"] for entry in manual]
-    else:
-        featured_names = [project["repo"] for project in featured]
-        other_names = [
-            repo["name"]
-            for repo in repos
-            if repo["name"] not in excluded
-            and repo["name"] not in featured_names
-            and (include_forks or not repo.get("fork"))
-        ]
-        repo_names = featured_names + other_names
-
-    releases: list[dict] = []
-    seen: set[str] = set()
-    for repo_name in repo_names:
-        if repo_name in seen:
-            continue
-        seen.add(repo_name)
-        release = fetch_latest_release(username, repo_name)
-        if not release:
-            continue
-        tag = release.get("tag_name", "").lstrip("vV")
-        if not tag:
-            continue
-        releases.append(
-            {
-                "repo": repo_name,
-                "tag": tag,
-                "published_at": release.get("published_at"),
-                "url": release.get("html_url")
-                or f"https://github.com/{username}/{repo_name}/releases/latest",
-            }
-        )
-
-    featured_order = {project["repo"]: index for index, project in enumerate(featured)}
-    releases.sort(
-        key=lambda item: (
-            featured_order.get(item["repo"], len(featured_order)),
-            -parse_github_time(item.get("published_at")).timestamp(),
-        )
-    )
-    return releases[:max_release_badges]
-
-
 def escape_shields_text(text: str) -> str:
     return str(text).replace("-", "--").replace("_", "__")
 
@@ -299,6 +238,29 @@ def fetch_release_downloads(username: str, repo: str) -> int:
     return total
 
 
+def release_badge(username: str, repo: str) -> str:
+    img = (
+        f"https://img.shields.io/github/v/release/{username}/{repo}"
+        f"?style=flat-square&label=version&color=3b8ed0&labelColor=1a1a2e"
+    )
+    return f"[![{repo} release]({img})](https://github.com/{username}/{repo}/releases/latest)"
+
+
+def project_name(username: str, project: dict) -> str:
+    repo = project["repo"]
+    name = f"[**{repo}**](https://github.com/{username}/{repo})"
+    if project.get("release"):
+        name += f" {release_badge(username, repo)}"
+    return name
+
+
+def build_featured(username: str, featured: list[dict]) -> str:
+    paragraphs = []
+    for project in featured:
+        paragraphs.append(f"{project_name(username, project)}: {project['description']}")
+    return "\n\n".join(paragraphs)
+
+
 def build_project_categories(username: str, categories: list[dict]) -> str:
     sections = []
     for category in categories:
@@ -309,37 +271,12 @@ def build_project_categories(username: str, categories: list[dict]) -> str:
             "| :--- | :--- | :---: |",
         ]
         for project in category["projects"]:
-            repo = project["repo"]
             lines.append(
-                f"| [**{repo}**](https://github.com/{username}/{repo}) "
+                f"| {project_name(username, project)} "
                 f"| {project['description']} | `{project['language']}` |"
             )
         sections.append("\n".join(lines))
     return "\n\n".join(sections)
-
-
-def build_dynamic_release_badges(username: str, repos: list[str]) -> str:
-    lines = []
-    for repo in repos:
-        img = (
-            f"https://img.shields.io/github/v/release/{username}/{repo}"
-            f"?style=flat-square&label={repo}&color=3b8ed0&labelColor=1a1a2e"
-        )
-        lines.append(f"[![{repo}]({img})](https://github.com/{username}/{repo}/releases/latest)")
-    return "\n".join(lines)
-
-
-def build_release_badges(releases: list[dict]) -> str:
-    if not releases:
-        return "_No published releases yet._"
-
-    parts = []
-    for release in releases:
-        repo = release["repo"]
-        tag = release["tag"]
-        img = static_badge(repo, tag)
-        parts.append(f"[![{repo} {tag}]({img})]({release['url']})")
-    return "\n".join(parts)
 
 
 def select_stats_repos(
@@ -437,28 +374,22 @@ def main() -> int:
     username = profile["username"]
 
     mapping: dict[str, str] = {}
+    if "{{FEATURED}}" in template:
+        mapping["FEATURED"] = build_featured(username, profile["featured"])
     if "{{PROJECT_CATEGORIES}}" in template:
         mapping["PROJECT_CATEGORIES"] = build_project_categories(
             username, profile["categories"]
         )
-    if "{{RELEASE_BADGES}}" in template and profile.get("release_badges"):
-        mapping["RELEASE_BADGES"] = build_dynamic_release_badges(
-            username, profile["release_badges"]
-        )
-
     needs_api = any(
         placeholder in template
         for placeholder in ("{{FEATURED_PROJECTS_TABLE}}", "{{STATS_BADGES}}")
-    ) or ("{{RELEASE_BADGES}}" in template and "RELEASE_BADGES" not in mapping)
+    )
     if needs_api:
         repos = fetch_user_repos(username)
         featured = select_featured_projects(username, profile, repos)
         print(f"featured projects: {', '.join(p['repo'] for p in featured)}", file=sys.stderr)
         if "{{FEATURED_PROJECTS_TABLE}}" in template:
             mapping["FEATURED_PROJECTS_TABLE"] = build_featured_table(username, featured)
-        if "{{RELEASE_BADGES}}" in template and "RELEASE_BADGES" not in mapping:
-            releases = discover_release_repos(username, repos, profile, featured)
-            mapping["RELEASE_BADGES"] = build_release_badges(releases)
         if "{{STATS_BADGES}}" in template:
             stats_repos = select_stats_repos(profile, repos, username, featured)
             mapping["STATS_BADGES"] = build_stats_badges(

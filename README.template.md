@@ -2,9 +2,13 @@
 
 I write Rust and C++, mostly mods and forks of software I use every day: messengers, a file manager, an Android home screen. The rest is speedrun tooling and tools that let AI agents operate a real computer.
 
-Most of it runs on Windows. Some of it runs on Linux. All of it started as something I needed myself.
+Most of it runs on Windows, some on Linux and Android. All of it started as something I needed myself.
 
 [Codeberg](https://codeberg.org/nevzery) · [GitLab](https://gitlab.com/n3vzery) · [speedrun.com](https://www.speedrun.com/users/nevzery) · Discord: `n3vzery`
+
+## Featured
+
+{{FEATURED}}
 
 {{PROJECT_CATEGORIES}}
 
@@ -16,10 +20,6 @@ I also send fixes upstream instead of keeping them in forks:
 - [rscode](https://github.com/rokartur/rscode): editor associations, terminal and viewport fixes.
 - [ShareX-Canary](https://github.com/ShareX/ShareX-Canary): upload error reporting and destination handling.
 - [ObsLite](https://github.com/25Dark25/ObsLite): recording and interface fixes.
-
-## Latest releases
-
-{{RELEASE_BADGES}}
 
 ## Support
 

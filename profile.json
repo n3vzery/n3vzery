@@ -1,23 +1,37 @@
 {
   "username": "n3vzery",
+  "featured": [
+    {
+      "repo": "muse-pc-use",
+      "description": "Lets Muse operate a real Windows PC: files, shell commands, live terminals, screenshots, mouse and keyboard. Four permission modes, from read-only Observe to Turbo, with secrets hard-denied in every mode.",
+      "release": true
+    },
+    {
+      "repo": "kilogram",
+      "description": "Telegram Desktop fork with a built-in WebSocket proxy for networks where Telegram is blocked, plus interface tweaks.",
+      "release": true
+    },
+    {
+      "repo": "rusty-launcher",
+      "description": "Android home screen launcher with a Rust core and a native Views shell. Kotlin only where Android requires it.",
+      "release": true
+    }
+  ],
   "categories": [
     {
       "title": "AI and developer tools",
       "projects": [
         {
-          "repo": "muse-pc-use",
-          "description": "Lets Muse operate a Windows PC: files, shell commands, live terminals, screenshots, mouse and keyboard. Four permission modes, from read-only Observe to Turbo.",
-          "language": "Rust"
-        },
-        {
           "repo": "rust-porting-skills",
-          "description": "Agent Skills for porting code to Rust: migration steps, FFI safety, floating-point compatibility, benchmarking.",
-          "language": "Markdown"
+          "description": "Agent Skills for porting code to Rust: migration, FFI safety, benchmarking.",
+          "language": "Markdown",
+          "release": true
         },
         {
           "repo": "sav-editor",
-          "description": "VS Code and rscode extension that opens game `.sav` files as editable JSON. Rust core compiled to WebAssembly.",
-          "language": "Rust / WASM"
+          "description": "VS Code and rscode extension that opens game `.sav` files as editable JSON.",
+          "language": "Rust / WASM",
+          "release": true
         }
       ]
     },
@@ -26,52 +40,40 @@
       "projects": [
         {
           "repo": "SelfMax",
-          "description": "MAX messenger mod with trackers removed and per-chat end-to-end encryption through `/smx` commands.",
-          "language": "Smali"
-        },
-        {
-          "repo": "kilogram",
-          "description": "Telegram Desktop fork with a built-in WebSocket proxy for networks where Telegram is blocked, plus interface tweaks.",
-          "language": "C++"
+          "description": "MAX messenger mod: trackers removed, per-chat end-to-end encryption via `/smx`.",
+          "language": "Smali",
+          "release": true
         },
         {
           "repo": "tg-ws-proxy-linux-wayland",
-          "description": "Local MTProto proxy for Telegram Desktop on Linux. GTK4 interface, works under Wayland.",
-          "language": "Python"
+          "description": "Local MTProto proxy for Telegram Desktop on Linux, GTK4, Wayland.",
+          "language": "Python",
+          "release": true
         },
         {
           "repo": "telegram-password-generator",
-          "description": "Telegram Mini App that generates passwords on the device. Nothing leaves the phone.",
-          "language": "JavaScript"
+          "description": "Telegram Mini App that generates passwords on the device.",
+          "language": "JavaScript",
+          "release": false
         }
       ]
     },
     {
-      "title": "Desktop, Android and speedrunning",
+      "title": "Speedrunning",
       "projects": [
         {
-          "repo": "rusty-launcher",
-          "description": "Android home screen launcher. Rust core, native Views shell, Kotlin only where Android requires it.",
-          "language": "Rust / Kotlin"
-        },
-        {
           "repo": "nztool_oar",
-          "description": "Speedrun tool for One-Armed Robber: macros, configurable hotkeys, themes, automatic updates. Official tool of the mod team.",
-          "language": "Rust"
+          "description": "One-Armed Robber speedrun tool: macros, hotkeys, themes, automatic updates. Official tool of the mod team.",
+          "language": "Rust",
+          "release": true
         },
         {
           "repo": "BoneroomsSpeedrunMod",
-          "description": "Potato Mode for The Bonerooms. Drops graphics settings for higher FPS in runs. Allowed on the leaderboard.",
-          "language": "C#"
+          "description": "Potato Mode for The Bonerooms: lower graphics settings for higher FPS. Allowed on the leaderboard.",
+          "language": "C#",
+          "release": true
         }
       ]
     }
-  ],
-  "release_badges": [
-    "muse-pc-use",
-    "SelfMax",
-    "kilogram",
-    "nztool_oar",
-    "rusty-launcher"
   ]
 }
