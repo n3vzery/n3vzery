@@ -9,6 +9,7 @@ import sys
 import urllib.error
 import urllib.parse
 import urllib.request
+import xml.sax.saxutils
 from datetime import UTC, datetime
 from pathlib import Path
 
@@ -49,7 +50,7 @@ def api_request(url: str) -> object | None:
     try:
         with urllib.request.urlopen(req, timeout=30) as resp:
             return json.loads(resp.read().decode("utf-8"))
-    except urllib.error.HTTPError as exc:
+    except (urllib.error.HTTPError, urllib.error.URLError, TimeoutError) as exc:
         print(f"warning: failed to fetch {url}: {exc}", file=sys.stderr)
         return None
 
@@ -185,31 +186,43 @@ def build_featured_table(username: str, projects: list[dict]) -> str:
     return "\n".join(lines)
 
 
-def escape_shields_text(text: str) -> str:
-    return str(text).replace("-", "--").replace("_", "__")
+BADGES_DIR = ROOT / "output" / "badges"
 
 
-def static_badge(
-    label: str,
-    message: str,
-    *,
-    style: str = "for-the-badge",
-    logo: str | None = "github",
-) -> str:
-    label_part = escape_shields_text(label).replace(" ", "%20")
-    message_part = escape_shields_text(message).replace(" ", "%20")
-    url = (
-        f"https://img.shields.io/badge/{label_part}-{message_part}-3b8ed0"
-        f"?style={style}&labelColor=1a1a2e"
-    )
-    if logo:
-        url += f"&logo={logo}"
-    return url
+def badge_slug(text: str) -> str:
+    slug = re.sub(r"[^a-z0-9]+", "-", str(text).lower()).strip("-")
+    return slug or "badge"
+
+
+def write_badge_svg(label: str, message: str, filename: str) -> str:
+    label = str(label)
+    message = str(message)
+    label_width = int(len(label) * 6.5) + 12
+    message_width = int(len(message) * 6.5) + 12
+    width = label_width + message_width
+    label_x = label_width / 2
+    message_x = label_width + message_width / 2
+    label_text = xml.sax.saxutils.escape(label)
+    message_text = xml.sax.saxutils.escape(message)
+    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="20" role="img" aria-label="{label_text}: {message_text}">
+  <title>{label_text}: {message_text}</title>
+  <rect width="{label_width}" height="20" fill="#1a1a2e"/>
+  <rect x="{label_width}" width="{message_width}" height="20" fill="#3b8ed0"/>
+  <g fill="#ffffff" text-anchor="middle" font-family="Verdana, DejaVu Sans, sans-serif" font-size="11">
+    <text x="{label_x}" y="14">{label_text}</text>
+    <text x="{message_x}" y="14">{message_text}</text>
+  </g>
+</svg>
+"""
+    BADGES_DIR.mkdir(parents=True, exist_ok=True)
+    path = BADGES_DIR / filename
+    path.write_text(svg, encoding="utf-8", newline="\n")
+    return f"output/badges/{filename}"
 
 
 def badge_img(label: str, message: str, alt: str) -> str:
-    src = static_badge(label, message).replace("&", "&amp;")
-    return f'<img src="{src}" alt="{alt}" />'
+    src = write_badge_svg(label, message, f"{badge_slug(alt)}.svg")
+    return f'<img src="{src}" alt="{xml.sax.saxutils.escape(alt)}" />'
 
 
 def format_commit_age(pushed_at: str | None) -> str:
@@ -238,11 +251,16 @@ def fetch_release_downloads(username: str, repo: str) -> int:
     return total
 
 
+def fetch_latest_release_tag(username: str, repo: str) -> str:
+    data = api_request(f"{API}/repos/{username}/{repo}/releases/latest")
+    if isinstance(data, dict) and data.get("tag_name"):
+        return str(data["tag_name"])
+    return "unknown"
+
+
 def release_badge(username: str, repo: str) -> str:
-    img = (
-        f"https://img.shields.io/github/v/release/{username}/{repo}"
-        f"?style=flat-square&label=version&color=3b8ed0&labelColor=1a1a2e"
-    )
+    tag = fetch_latest_release_tag(username, repo)
+    img = write_badge_svg("version", tag, f"{repo}-release.svg")
     return f"[![{repo} release]({img})](https://github.com/{username}/{repo}/releases/latest)"
 
 

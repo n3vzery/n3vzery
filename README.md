@@ -8,33 +8,33 @@ Most of it runs on Windows, some on Linux and Android. All of it started as some
 
 ## Featured
 
-[**muse-pc-use**](https://github.com/n3vzery/muse-pc-use) [![muse-pc-use release](https://img.shields.io/github/v/release/n3vzery/muse-pc-use?style=flat-square&label=version&color=3b8ed0&labelColor=1a1a2e)](https://github.com/n3vzery/muse-pc-use/releases/latest): Lets Muse operate a real Windows PC: files, shell commands, live terminals, screenshots, mouse and keyboard. Four permission modes, from read-only Observe to Turbo, with secrets hard-denied in every mode.
+[**muse-pc-use**](https://github.com/n3vzery/muse-pc-use) [![muse-pc-use release](output/badges/muse-pc-use-release.svg)](https://github.com/n3vzery/muse-pc-use/releases/latest): Lets Muse operate a real Windows PC: files, shell commands, live terminals, screenshots, mouse and keyboard. Four permission modes, from read-only Observe to Turbo, with secrets hard-denied in every mode.
 
-[**kilogram**](https://github.com/n3vzery/kilogram) [![kilogram release](https://img.shields.io/github/v/release/n3vzery/kilogram?style=flat-square&label=version&color=3b8ed0&labelColor=1a1a2e)](https://github.com/n3vzery/kilogram/releases/latest): Telegram Desktop fork with a built-in WebSocket proxy for networks where Telegram is blocked, plus interface tweaks.
+[**kilogram**](https://github.com/n3vzery/kilogram) [![kilogram release](output/badges/kilogram-release.svg)](https://github.com/n3vzery/kilogram/releases/latest): Telegram Desktop fork with a built-in WebSocket proxy for networks where Telegram is blocked, plus interface tweaks.
 
-[**rusty-launcher**](https://github.com/n3vzery/rusty-launcher) [![rusty-launcher release](https://img.shields.io/github/v/release/n3vzery/rusty-launcher?style=flat-square&label=version&color=3b8ed0&labelColor=1a1a2e)](https://github.com/n3vzery/rusty-launcher/releases/latest): Android home screen launcher with a Rust core and a native Views shell. Kotlin only where Android requires it.
+[**rusty-launcher**](https://github.com/n3vzery/rusty-launcher) [![rusty-launcher release](output/badges/rusty-launcher-release.svg)](https://github.com/n3vzery/rusty-launcher/releases/latest): Android home screen launcher with a Rust core and a native Views shell. Kotlin only where Android requires it.
 
 ## AI and developer tools
 
 | Project | Description | Language |
 | :--- | :--- | :---: |
-| [**rust-porting-skills**](https://github.com/n3vzery/rust-porting-skills) [![rust-porting-skills release](https://img.shields.io/github/v/release/n3vzery/rust-porting-skills?style=flat-square&label=version&color=3b8ed0&labelColor=1a1a2e)](https://github.com/n3vzery/rust-porting-skills/releases/latest) | Agent Skills for porting code to Rust: migration, FFI safety, benchmarking. | `Markdown` |
-| [**sav-editor**](https://github.com/n3vzery/sav-editor) [![sav-editor release](https://img.shields.io/github/v/release/n3vzery/sav-editor?style=flat-square&label=version&color=3b8ed0&labelColor=1a1a2e)](https://github.com/n3vzery/sav-editor/releases/latest) | VS Code and rscode extension that opens game `.sav` files as editable JSON. | `Rust / WASM` |
+| [**rust-porting-skills**](https://github.com/n3vzery/rust-porting-skills) [![rust-porting-skills release](output/badges/rust-porting-skills-release.svg)](https://github.com/n3vzery/rust-porting-skills/releases/latest) | Agent Skills for porting code to Rust: migration, FFI safety, benchmarking. | `Markdown` |
+| [**sav-editor**](https://github.com/n3vzery/sav-editor) [![sav-editor release](output/badges/sav-editor-release.svg)](https://github.com/n3vzery/sav-editor/releases/latest) | VS Code and rscode extension that opens game `.sav` files as editable JSON. | `Rust / WASM` |
 
 ## Messaging
 
 | Project | Description | Language |
 | :--- | :--- | :---: |
-| [**SelfMax**](https://github.com/n3vzery/SelfMax) [![SelfMax release](https://img.shields.io/github/v/release/n3vzery/SelfMax?style=flat-square&label=version&color=3b8ed0&labelColor=1a1a2e)](https://github.com/n3vzery/SelfMax/releases/latest) | MAX messenger mod: trackers removed, per-chat end-to-end encryption via `/smx`. | `Smali` |
-| [**tg-ws-proxy-linux-wayland**](https://github.com/n3vzery/tg-ws-proxy-linux-wayland) [![tg-ws-proxy-linux-wayland release](https://img.shields.io/github/v/release/n3vzery/tg-ws-proxy-linux-wayland?style=flat-square&label=version&color=3b8ed0&labelColor=1a1a2e)](https://github.com/n3vzery/tg-ws-proxy-linux-wayland/releases/latest) | Local MTProto proxy for Telegram Desktop on Linux, GTK4, Wayland. | `Python` |
+| [**SelfMax**](https://github.com/n3vzery/SelfMax) [![SelfMax release](output/badges/SelfMax-release.svg)](https://github.com/n3vzery/SelfMax/releases/latest) | MAX messenger mod: trackers removed, per-chat end-to-end encryption via `/smx`. | `Smali` |
+| [**tg-ws-proxy-linux-wayland**](https://github.com/n3vzery/tg-ws-proxy-linux-wayland) [![tg-ws-proxy-linux-wayland release](output/badges/tg-ws-proxy-linux-wayland-release.svg)](https://github.com/n3vzery/tg-ws-proxy-linux-wayland/releases/latest) | Local MTProto proxy for Telegram Desktop on Linux, GTK4, Wayland. | `Python` |
 | [**telegram-password-generator**](https://github.com/n3vzery/telegram-password-generator) | Telegram Mini App that generates passwords on the device. | `JavaScript` |
 
 ## Speedrunning
 
 | Project | Description | Language |
 | :--- | :--- | :---: |
-| [**nztool_oar**](https://github.com/n3vzery/nztool_oar) [![nztool_oar release](https://img.shields.io/github/v/release/n3vzery/nztool_oar?style=flat-square&label=version&color=3b8ed0&labelColor=1a1a2e)](https://github.com/n3vzery/nztool_oar/releases/latest) | One-Armed Robber speedrun tool: macros, hotkeys, themes, automatic updates. Official tool of the mod team. | `Rust` |
-| [**BoneroomsSpeedrunMod**](https://github.com/n3vzery/BoneroomsSpeedrunMod) [![BoneroomsSpeedrunMod release](https://img.shields.io/github/v/release/n3vzery/BoneroomsSpeedrunMod?style=flat-square&label=version&color=3b8ed0&labelColor=1a1a2e)](https://github.com/n3vzery/BoneroomsSpeedrunMod/releases/latest) | Potato Mode for The Bonerooms: lower graphics settings for higher FPS. Allowed on the leaderboard. | `C#` |
+| [**nztool_oar**](https://github.com/n3vzery/nztool_oar) [![nztool_oar release](output/badges/nztool_oar-release.svg)](https://github.com/n3vzery/nztool_oar/releases/latest) | One-Armed Robber speedrun tool: macros, hotkeys, themes, automatic updates. Official tool of the mod team. | `Rust` |
+| [**BoneroomsSpeedrunMod**](https://github.com/n3vzery/BoneroomsSpeedrunMod) [![BoneroomsSpeedrunMod release](output/badges/BoneroomsSpeedrunMod-release.svg)](https://github.com/n3vzery/BoneroomsSpeedrunMod/releases/latest) | Potato Mode for The Bonerooms: lower graphics settings for higher FPS. Allowed on the leaderboard. | `C#` |
 
 ## Upstream contributions
 
